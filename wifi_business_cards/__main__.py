@@ -17,7 +17,7 @@ from reportlab.pdfgen import canvas
 app = typer.Typer()
 
 WIFI_QR_CODE_FORMAT = "WIFI:T:{encryption_type};S:{ssid};P:{password};;"
-
+FONT_FAMILY = 'Roboto'
 
 LABEL_CONFIG = {
     "label-height": 2 * inch,
@@ -38,13 +38,13 @@ LABEL_CONFIG = {
 
 def register_fonts():
     pdfmetrics.registerFont(
-        TTFont("normal", "/usr/share/fonts/truetype/ubuntu/Ubuntu-R.ttf")
+        TTFont("normal", "/usr/share/fonts/TTF/FiraCodeNerdFontMono-Regular.ttf")
     )
     pdfmetrics.registerFont(
-        TTFont("mono", "/usr/share/fonts/truetype/ubuntu/UbuntuMono-R.ttf")
+        TTFont("mono", "/usr/share/fonts/TTF/FiraCodeNerdFontMono-Regular.ttf")
     )
     pdfmetrics.registerFont(
-        TTFont("bold", "/usr/share/fonts/truetype/ubuntu/Ubuntu-B.ttf")
+        TTFont("bold", "/usr/share/fonts/TTF/FiraCodeNerdFontMono-Bold.ttf")
     )
 
 
