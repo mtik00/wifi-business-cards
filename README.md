@@ -13,17 +13,11 @@ Setup is pretty rudimentary.  Aside from the Python package, the app requires a 
 
 Create the PDF file with:
 
-    python -m wifi_business_cards <path to data.json> <path to output pdf>
+    uv run python wifi_business_cards/__main__.py <path to data.json> <path to output pdf>
 
 The single-page output can be printed on Avery 5371 Business Cards.
 
 ## Installation
-
-Clone the repo and then:
-
-    poetry install
-
-The only things you need are `qrcode` and `reportlab`, so you could also `pip install qrcode reportlab` and then run the module.  _Technically_ the module also relies on `typer`.
 
 Surely you'll need to modify the fonts used if you aren't running this on an Ubuntu-based Linux distribution.
 
